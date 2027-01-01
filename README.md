@@ -1,6 +1,6 @@
-# Zapier Discount Code (December 2026)
+# Zapier Discount Code (January 2027)
 
-**Updated 29 December 2026: there is no Zapier discount code to type. The current Zapier referral link is https://try.zapier.com/ws4mmx1cbs4s**
+**Updated 1 January 2027: there is no Zapier discount code to type. The current Zapier referral link is https://try.zapier.com/ws4mmx1cbs4s**
 
 The link opens Zapier's normal sign-up with a 14-day Professional trial and no credit card. It does not lower the price. If you want to pay less, use one of the discounts further down. They are Zapier's own and need no code.
 
@@ -12,7 +12,7 @@ The link opens Zapier's normal sign-up with a 14-day Professional trial and no c
 | Who it is for | New Zapier accounts |
 | Yearly billing | 33% off |
 | Registered nonprofits | another 15% off any paid plan |
-| Last checked | 29 December 2026 |
+| Last checked | 1 January 2027 |
 
 ## What Zapier costs
 
